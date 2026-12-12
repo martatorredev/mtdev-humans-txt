@@ -1,0 +1,71 @@
+#mtdev-team-builder {
+	box-sizing: border-box;
+	max-width: 760px;
+	margin: 0 0 24px;
+	padding: 20px;
+	border: 1px solid #c3c4c7;
+	border-radius: 4px;
+	background: #fff;
+	min-width: 0;
+}
+
+#mtdev-team-builder legend {
+	padding: 0 8px;
+	font-size: 14px;
+	font-weight: 600;
+}
+
+.mtdev-team-fields {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 16px;
+	margin: 20px 0;
+}
+
+.form-table #mtdev-team-builder .mtdev-team-field {
+	margin: 0;
+}
+
+.form-table #mtdev-team-builder .mtdev-team-field label {
+	display: block;
+	margin-bottom: 6px;
+	font-weight: 500;
+}
+
+.form-table #mtdev-team-builder .mtdev-team-field input {
+	box-sizing: border-box;
+	width: 100%;
+	max-width: 100%;
+	margin: 0;
+}
+
+#mtdev-team-status:not(:empty) {
+	margin-top: 12px;
+}
+
+#mtdev_content {
+	min-height: 340px;
+	tab-size: 4;
+}
+
+@media (max-width: 782px) {
+	.mtdev-team-fields {
+		grid-template-columns: minmax(0, 1fr);
+	}
+
+	#mtdev-team-builder {
+		padding: 16px;
+	}
+}
+
+#mtdev-add-social {
+	margin-top: 8px;
+}
+
+.mtdev-social-row {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) auto;
+	gap: 8px;
+	margin-top: 8px;
+	align-items: center;
+}

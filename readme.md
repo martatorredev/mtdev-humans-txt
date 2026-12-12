@@ -1,26 +1,67 @@
 # MTDEV Humans TXT
 
-Create and serve a virtual `humans.txt` file and add the `rel=author` link to your site's `<head>`. Edit it directly in WordPress, no FTP needed.
+Every website has people behind it. MTDEV Humans TXT gives developers,
+designers, content creators and other contributors a place to be credited.
 
-This is the development home of the plugin. The published version lives in the
-[WordPress.org Plugin Directory](https://wordpress.org/plugins/) (pending review).
+Create and manage your humans.txt file directly from WordPress.
+
+[Download from WordPress.org](https://wordpress.org/plugins/mtdev-humans-txt/)
 
 ## Features
 
-- Serves a virtual `/humans.txt` (no physical file written to disk).
-- Adds the recommended `<link rel="author" type="text/plain">` tag to the site head (toggleable).
-- Editable content from **Settings → Humans.txt**, with a default template based on the [humanstxt.org](https://humanstxt.org) standard.
-- Output as `text/plain` with UTF-8 encoding.
-- No external server calls. Multisite friendly. Clean uninstall.
+- Visual team member builder.
+- Multiple social profiles per team member.
+- Editable humans.txt content.
+- TEAM, THANKS and SITE sections.
+- Virtual humans.txt file with UTF-8 encoding.
+- Optional rel="author" link.
+- WordPress Multisite support.
+- Responsive interface with keyboard navigation.
+- No tracking, external requests or third-party dependencies.
+- Clean uninstall and translation-ready interface.
+
+## Requirements
+
+- WordPress 5.9 or higher.
+- PHP 8.1 or higher.
+- Pretty permalinks enabled.
+- Tested up to WordPress 7.2.
 
 ## Installation
 
-1. Download or clone this repository into `wp-content/plugins/mtdev-humans-txt`.
-2. Activate **MTDEV Humans TXT** from the Plugins screen.
-3. Go to **Settings → Humans.txt** to edit the content.
-4. Visit `https://your-site.com/humans.txt` to verify.
+1. Install MTDEV Humans TXT from the WordPress Plugin Directory.
+2. Activate the plugin.
+3. Go to Settings > Humans.txt.
+4. Add your team members and save your changes.
+5. Visit https://your-site.com/humans.txt.
 
-> If `/humans.txt` returns a 404 right after activating, go to **Settings → Permalinks** and save to flush rewrite rules.
+## Screenshots
+
+### Visual team member builder
+
+![Team member builder](screenshots/screenshot-1.png)
+
+### Editable content
+
+![Editable content](screenshots/screenshot-2.png)
+
+### Public humans.txt file
+
+![Public humans.txt file](screenshots/screenshot-3.png)
+
+## Changelog
+
+See [readme.txt](readme.txt).
+
+## Support and contributions
+
+- [GitHub Issues](https://github.com/martatorredev/mtdev-humans-txt/issues)
+- [WordPress.org support](https://wordpress.org/support/plugin/mtdev-humans-txt/)
+- [humans.txt initiative](https://humanstxt.org/)
+
+## Author
+
+[Marta Torre](https://martatorre.dev), WordPress developer.
 
 ## License
 
